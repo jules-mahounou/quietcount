@@ -1,5 +1,7 @@
 # quietcount
 
+[![tests](https://github.com/jules-mahounou/quietcount/actions/workflows/tests.yml/badge.svg)](https://github.com/jules-mahounou/quietcount/actions/workflows/tests.yml)
+
 Cookieless, privacy-friendly page view counter for PHP.
 
 quietcount counts **views** and **unique visitors** per page and per day, without cookies and without storing any personal data. No consent banner is needed for it, and there is no third-party service: the numbers stay in your own database.
