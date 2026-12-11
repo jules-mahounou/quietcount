@@ -49,8 +49,10 @@ jobs:
       - name: Install dependencies
         run: composer update --no-interaction --no-progress
 
+      # --fail-on-skipped: here every database is available, so a skipped
+      # test means something is wrong and must turn the run red.
       - name: Run tests
-        run: composer test
+        run: composer test -- --fail-on-skipped
         env:
           QUIETCOUNT_MYSQL_DSN: mysql:host=127.0.0.1;port=3306;dbname=quietcount
           QUIETCOUNT_MYSQL_USER: root
