@@ -1,6 +1,10 @@
 # quietcount
 
 [![tests](https://github.com/jules-mahounou/quietcount/actions/workflows/tests.yml/badge.svg)](https://github.com/jules-mahounou/quietcount/actions/workflows/tests.yml)
+[![Latest version](https://img.shields.io/packagist/v/jules-mahounou/quietcount)](https://packagist.org/packages/jules-mahounou/quietcount)
+[![PHP version](https://img.shields.io/packagist/dependency-v/jules-mahounou/quietcount/php)](https://packagist.org/packages/jules-mahounou/quietcount)
+[![Downloads](https://img.shields.io/packagist/dt/jules-mahounou/quietcount)](https://packagist.org/packages/jules-mahounou/quietcount)
+[![License](https://img.shields.io/packagist/l/jules-mahounou/quietcount)](LICENSE)
 
 Cookieless, privacy-friendly page view counter for PHP.
 
