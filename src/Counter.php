@@ -91,7 +91,8 @@ final class Counter
     public static function isValidKey(string $key): bool
     {
         // preg_match() returns false on invalid UTF-8, which is refused too.
+        // \z, not $: $ would also accept a key ending with a new line.
         return strlen($key) <= self::MAX_KEY_LENGTH
-            && preg_match('/^[^\s\x00-\x1F\x7F]+$/u', $key) === 1;
+            && preg_match('/^[^\s\x00-\x1F\x7F]+\z/u', $key) === 1;
     }
 }
