@@ -6,7 +6,7 @@ Cookieless, privacy-friendly page view counter for PHP.
 
 quietcount counts **views** and **unique visitors** per page and per day, without cookies and without storing any personal data. No consent banner is needed for it, and there is no third-party service: the numbers stay in your own database.
 
-> **Status:** in development, not released yet.
+> **Status:** early release (0.x). The API may still change before 1.0.
 
 ## How it works
 
