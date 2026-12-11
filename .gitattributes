@@ -1,0 +1,9 @@
+# Store text files with LF line endings, whatever the OS.
+* text=auto eol=lf
+
+# Left out of the archive Composer downloads: users only need src/.
+/tests            export-ignore
+/.gitattributes   export-ignore
+/.gitignore       export-ignore
+/.github          export-ignore
+/phpunit.xml.dist export-ignore

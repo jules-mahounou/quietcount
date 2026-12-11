@@ -1,0 +1,45 @@
+{
+    "name": "jules-mahounou/quietcount",
+    "description": "Cookieless, privacy-friendly page view counter for PHP: daily views and unique visitors per page, no personal data stored.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "analytics",
+        "page views",
+        "counter",
+        "privacy",
+        "gdpr",
+        "cookieless",
+        "statistics"
+    ],
+    "homepage": "https://github.com/jules-mahounou/quietcount",
+    "authors": [
+        {
+            "name": "Jules TODJINOU",
+            "homepage": "https://github.com/jules-mahounou"
+        }
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-pdo": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Quietcount\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Quietcount\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
